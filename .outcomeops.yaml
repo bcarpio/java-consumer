@@ -1,0 +1,11 @@
+version: "1.0"
+code_generation:
+  backend: "java"
+project_context: |
+  java-consumer is the CONSUMER repo in the Java cross-repo test pair (producer =
+  java-shared). Service.java imports com.bcarpio.shared.MathUtils and calls add /
+  multiply across the repo boundary (ADR-056).
+ingestion:
+  symbol_graph:
+    enabled: true
+    languages: ["java"]
